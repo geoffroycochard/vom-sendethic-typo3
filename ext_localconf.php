@@ -11,7 +11,8 @@ defined('TYPO3') or die();
     ],
     [
         \OrleansMetropole\SendethicTypo3\Controller\UnsubscribeController::class => 'unsubscribeSegment,confirmSegmentUnsubscribe,unsubscribeAll,confirmDeleteAll,success,error'
-    ]
+    ],
+    \TYPO3\CMS\Extbase\Utility\ExtensionUtility::PLUGIN_TYPE_CONTENT_ELEMENT
 );
 
 // Configuration des routes
