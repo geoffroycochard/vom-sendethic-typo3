@@ -24,7 +24,7 @@ Ajoutez dans le fichier `ext_localconf.php` de votre site-package :
 
 ```php
 \TYPO3\CMS\Core\Utility\ExtensionManagementUtility::addPageTSConfig(
-    '<INCLUDE_TYPOSCRIPT: source="FILE:EXT:sendethic_typo3/Configuration/TsConfig/Page/All.tsconfig">'
+    "@import 'EXT:sendethic_typo3/Configuration/TsConfig/Page/All.tsconfig'"
 );
 ```
 
